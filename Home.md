@@ -1,1 +1,1 @@
-Welcome
+Ice Tile Physics is a web game, running on Babylon.js
