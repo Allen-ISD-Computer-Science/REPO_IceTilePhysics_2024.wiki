@@ -2,9 +2,9 @@ Welcome to the REPO_IceTilePhysics_2024 wiki!
 
 <details>
 
-<summary>Tips for collapsed sections</summary>
+<summary>Test Collapse</summary>
 
-### You can add a header
+### Collapsed
 
 You can add text within a collapsed section. 
 
