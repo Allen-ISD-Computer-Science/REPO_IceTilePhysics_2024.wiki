@@ -18,10 +18,14 @@ Uses getTile to get the levelPoint's data, then changes the behavior to the inpu
 Checks what 
 
 ## activateBehavior
+Gets the behavior context of the slide using the behaviorContextFactory, then activates the "slide on" behavior of the current tile. After the behavior is activated, if the entity has not stopped sliding, then the "slide into" behavior of the next tile is activated.
+
+## calculateSlide
+Sets the slide direction and activates the starting context of the slide using the direction. While the slide continues, the entity's current face is compared with the next tile's face. If the face is different, then the slide direction is changed using the FaceToDirectionMap using the upcoming face. Then the entity's position is set to the nextPosition, and nextPosition is set to null.
 
 ### LevelPoint
 
-###LevelPointFactory
+### LevelPointFactory
 
 ### behaviorContextFactory
 # 
